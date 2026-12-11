@@ -1,0 +1,17 @@
+# Python 运行时产生的缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 本地数据文件：里面有个人任务，且由程序自动生成，不要提交到仓库
+tasks.json
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 常见编辑器配置
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,3 @@
+# 本项目只使用 Python 标准库（tkinter / json / datetime / uuid / dataclasses），
+# 不需要安装任何第三方依赖。保留此文件是为了让仓库结构更规范、便于以后扩展。
+# 如果你愿意，也可以执行 `pip install -r requirements.txt`，它会正常结束但什么都不装。
